@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wave Mechanics Lab</title>
+    <link rel="stylesheet" href="www.css">
+</head>
+<body>
+    <div class="container wave-accent">
+        <a href="index.html" class="btn-back">⬅ Back to Dashboard</a>
+        <div class="sim-card">
+            <h2 style="color:var(--accent-blue); margin-bottom:15px;">Wave Mechanics Lab Workspace</h2>
+            <div class="canvas-container">
+                <canvas id="waveCanvas"></canvas>
+            </div>
+            <div class="controls">
+                <div class="control-group">
+                    <label for="waveAmp">Amplitude:</label>
+                    <input type="range" id="waveAmp" min="5" max="90" value="45">
+                    <span id="waveAmpVal">45</span>
+                </div>
+                <div class="control-group">
+                    <label for="waveFreq">Frequency (Hz):</label>
+                    <input type="range" id="waveFreq" min="1" max="10" step="0.5" value="3">
+                    <span id="waveFreqVal">3</span>
+                </div>
+                <div class="control-group">
+                    <label for="waveLen">Wavelength:</label>
+                    <input type="range" id="waveLen" min="40" max="300" value="160">
+                    <span id="waveLenVal">160</span>
+                </div>
+                <div class="control-group">
+                    <label>Waveform Node:</label>
+                    <div class="btn-group">
+                        <button id="btnSine" class="active">Sine Wave</button>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="sandbox.js"></script>
+</body>
+</html>

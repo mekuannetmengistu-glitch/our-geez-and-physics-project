@@ -1,0 +1,42 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Magnetic Field Lab</title>
+    <link rel="stylesheet" href="www.css">
+</head>
+<body>
+    <div class="container magnetic-accent">
+        <a href="index.html" class="btn-back">⬅ Back to Dashboard</a>
+        <div class="sim-card">
+            <h2 style="color:var(--accent-red); margin-bottom:15px;">Magnetic Vector Alignment</h2>
+            <div class="canvas-container">
+                <canvas id="magneticCanvas"></canvas>
+            </div>
+            <div class="controls">
+                <div class="control-group">
+                    <label for="magStrength">Magnet Strength:</label>
+                    <input type="range" id="magStrength" min="10" max="100" value="50">
+                    <span id="magStrengthVal">50</span>
+                </div>
+                <div class="control-group">
+                    <label>Alignment Mode:</label>
+                    <div class="btn-group">
+                        <button id="btnBar" class="active">Single Bar</button>
+                        <button id="btnRepel">Repulsion (N-N)</button>
+                        <button id="btnAttract">Attraction (N-S)</button>
+                    </div>
+                </div>
+                <p style="font-size:0.8rem; color:var(--text-muted); text-align:center; margin-top:8px;">
+                    💡 Tip: Try dragging the magnet blocks inside the panel box above to see real-time interaction!
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="sandbox.js"></script>
+</body>
+</html>

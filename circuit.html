@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DC Circuit Lab</title>
+    <link rel="stylesheet" href="www.css">
+</head>
+<body>
+    <div class="container circuit-accent">
+        <a href="index.html" class="btn-back">⬅ Back to Dashboard</a>
+        <div class="sim-card">
+            <h2 style="color:var(--accent-green); margin-bottom:15px;">DC Circuit Simulator Flow</h2>
+            <div class="canvas-container">
+                <canvas id="circuitCanvas"></canvas>
+            </div>
+            <div class="controls">
+                <div class="control-group">
+                    <label>Configuration:</label>
+                    <div class="btn-group">
+                        <button id="btnSeries" class="active">Series Loop</button>
+                        <button id="btnParallel">Parallel Branches</button>
+                    </div>
+                </div>
+                <div class="control-group">
+                    <label>Circuit Cutoff:</label>
+                    <button id="btnToggleSwitch" style="background-color: #d97706;">Switch: Closed</button>
+                </div>
+                <div class="control-group">
+                    <label for="cirVoltage">Voltage (V):</label>
+                    <input type="range" id="cirVoltage" min="1" max="50" value="12">
+                    <span id="cirVoltageVal">12V</span>
+                </div>
+                <div class="control-group">
+                    <label for="cirR1">Resistor 1 (Ω):</label>
+                    <input type="range" id="cirR1" min="2" max="100" value="20">
+                    <span id="cirR1Val">20Ω</span>
+                </div>
+                <div class="control-group">
+                    <label for="cirR2">Resistor 2 (Ω):</label>
+                    <input type="range" id="cirR2" min="2" max="100" value="30">
+                    <span id="cirR2Val">30Ω</span>
+                </div>
+                <div id="circuitWarning" class="warning-badge">
+                    ⚠️ OVERCURRENT WARNING: Load Exceeds 1.00A Threshold!
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="sandbox.js"></script>
+</body>
+</html>

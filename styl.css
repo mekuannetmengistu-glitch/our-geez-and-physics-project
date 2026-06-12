@@ -1,0 +1,220 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #1e5631;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e5631;
+    color: white;
+    margin-top: 40px;
+}
+
+/* Home Page Grid */
+.home-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.menu-card:hover {
+    transform: scale(1.05);
+    background-color: #e8f5e9;
+}
+
+
+/* Content Layout */
+.content-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.lesson-section, .quiz-section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+blockquote {
+    background: #f1f8e9;
+    border-left: 5px solid #8bc34a;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.back-btn {
+    color: white;
+    text-decoration: none;
+    background: #e65100;
+    padding: 8px 15px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Beginner Level Elements */
+.fidel-grid button {
+    font-size: 20px;
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #f9a825;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+.pronoun-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.pronoun-table th, .pronoun-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.pronoun-table th { background-color: #1e5631; color: white; }
+
+.quiz-options button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #e0e0e0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.quiz-options button:hover { background-color: #bdbdbd; }
+
+/* Intermediate Level Elements */
+.scramble-container {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px dashed #1e5631;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.word-pool {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.word-card {
+    background-color: #1e5631;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    user-select: none;
+    transition: transform 0.2s;
+}
+
+.word-card:hover {
+    transform: translateY(-3px);
+    background-color: #2e7d32;
+}
+
+.answer-zone {
+    min-height: 50px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.action-btns button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.check-btn { background-color: #4caf50; color: white; }
+.reset-btn { background-color: #f44336; color: white; }
+
+/* Advanced Level Elements */
+.translation-box {
+    background-color: #fff3e0;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #ff9800;
+    margin-top: 15px;
+}
+
+.translation-box input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.submit-btn {
+    background-color: #ff9800;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* History Elements */
+.history-content p { line-height: 1.8; font-size: 17px; text-align: justify; }
+.highlight-box { background-color: #e1f5fe; border-left: 5px solid #0288d1; padding: 15px; margin: 20px 0; border-radius: 4px; }
+.finish-btn { display: block; width: 200px; margin: 30px auto; padding: 12px; background-color: #1e5631; color: white; text-align: center; text-decoration: none; font-weight: bold; border-radius: 25px; }
+
+/* Vocabulary Elements */
+.search-box { width: 100%; padding: 12px; font-size: 18px; margin-bottom: 20px; border: 2px solid #1e5631; border-radius: 5px; box-sizing: border-box; }
+.vocab-list { list-style: none; padding: 0; }
+.vocab-item { background: #f9f9f9; padding: 15px; margin-bottom: 10px; border-radius: 5px; display: flex; justify-content: space-between; font-size: 18px; border-left: 4px solid #1e5631; }
+.vocab-geez { font-weight: bold; color: #1e5631; }

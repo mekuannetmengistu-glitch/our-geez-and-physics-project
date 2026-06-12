@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>መካከለኛ ደረጃ - Ge'ez Learning</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+
+    <header>
+        <h1>ደረጃ 2: መካከለኛ (Intermediate Level)</h1>
+        <a href="home.html" class="back-btn"> ወደ ዋናው ገጽ ተመለስ</a>
+    </header>
+
+    <main class="content-container">
+        <section class="lesson-section">
+            <h2>ትምህርት አንድ: የግዕዝ አረፍተ-ነገር ምስረታ</h2>
+            <p>በግዕዝ ቋንቋ አረፍተ-ነገር ሲመሰረት በአብዛኛው <strong>ግሥ + ባለቤት + ተሳቢ </strong> ወይም <strong>ባለቤት + ተሳቢ + ግሥ</strong> ሊሆን ይችላል።</p>
+            
+            
+                
+            
+
+            <blockquote>
+    <strong>ምሳሌ፦</strong><br>
+    • ነገረ ውእቱ ብእሴ (ነገረ = ተናገረ፣ ውእቱ = እሱ፣ ብእሴ = ሰውየው)<br>
+    • ትርጉም: እሱ ለሰውየው ተናገረ።
+</blockquote>
+
+<blockquote>
+    <strong>ተጨማሪ ምሳሌ 1፦</strong><br>
+    • ቀተለ ውእቱ አንበሳ (ቀተለ = ገደለ፣ ውእቱ = እሱ፣ አንበሳ = አንበሳ)<br>
+    • ትርጉም: እሱ አንበሳ ገደለ።
+</blockquote>
+
+<blockquote>
+    <strong>ተጨማሪ ምሳሌ 2፦</strong><br>
+    • ሐወጸት ይእቲ ብእሲተ (ሐወጸት = ጎበኘች፣ ይእቲ = እሷ፣ ብእሲተ = ሴትዮዋን)<br>
+    • ትርጉም: እሷ ሴትዮዋን ጎበኘች።
+</blockquote>
+
+<blockquote>
+    <strong>ተጨማሪ ምሳሌ 3፦</strong><br>
+    • ጸሐፉ እሙንቱ መጽሐፈ (ጸሐፉ = ጻፉ፣ እሙንቱ = እነሱ፣ መጽሐፈ = መጽሐፍ)<br>
+    • ትርጉም: እነሱ መጽሐፍ ጻፉ።
+</blockquote>
+
+<blockquote>
+    <strong>ተጨማሪ ምሳሌ 4፦</strong><br>
+    • በልዐት ይእቲ እክለ (በልዐት = በላች፣ ይእቲ = እሷ፣ እክለ = እህል)<br>
+    • ትርጉም: እሷ እህል በላች።
+</blockquote>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎮 የቃላት ቅደም ተከተል ጨዋታ</h2>
+            <p>የሚከተሉትን የተዘበራረቁ ቃላት በቅደም ተከተል በመጫን ትክክለኛ አረፍተ-ነገር ስራ </p>
+            
+            <div class="scramble-container">
+                <div class="word-pool" id="wordPool"></div>
+                <h3>የአንተ መልስ፦</h3>
+                <div class="answer-zone" id="answerZone">
+                    <span style="color: #aaa;">ቃላቱን ሲጫን እዚህ ይደረደራሉ...</span>
+                </div>
+                <div class="action-btns">
+                    <button class="check-btn" onclick="checkSentence()">መልሴን አረጋግጥ</button>
+                   <button onclick="restartScrambleGame()">ድጋሚ ጀምር</button>
+                    
+                </div>
+                <h3 id="game-result" style="margin-top: 15px;"></h3>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

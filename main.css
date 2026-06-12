@@ -1,0 +1,70 @@
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #0f172a; /* ማራኪ ጥቁር Slate ጀርባ */
+    color: #f8fafc;
+    text-align: center;
+}
+
+header {
+    padding: 60px 20px;
+    /* ይበልጥ ዘመናዊና ክላሲክ የሆነ ግራዲየንት */
+    background: linear-gradient(135deg, #1e1b4b, #311042, #4c0519); 
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-bottom: 1px solid #334155;
+}
+
+.portal-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background-color: #1e293b; /* ከጀርባው ጋር የሚዋሃድ የካርድ ቀለም */
+    color: #f8fafc;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border: 1px solid #334155;
+    border-radius: 16px; /* ይበልጥ ለስላሳ ጠርዝ */
+    padding: 35px 25px;
+    width: 300px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-card:hover {
+    transform: translateY(-8px); /* ወደ ላይ ከፍ የማለት መንፈስ */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-color: #475569;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    color: #0f172a;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    opacity: 0.9;
+    transform: scale(1.03);
+}
+
+/* በእያንዳንዱ ፕሮጄክት ባህሪ መሰረት የደመቁ የአዝራር ቀለማት */
+.geez-card .btn { 
+    background-color: #10b981; /* Emerald አረንጓዴ ለግዕዝ */
+    color: white;
+} 
+.physics-card .btn { 
+    background-color: #38bdf8; /* Neon ሰማያዊ ለፊዚክስ */
+    color: #0f172a;
+}
